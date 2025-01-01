@@ -15,3 +15,5 @@ def test_pipeline_single_step():
 def test_pipeline_chain():
     p = Pipeline(steps=[lambda x: x * 2, lambda x: x + 3])
     assert p.run(5) == 13
+
+# type: ignore[misc]  - added in v0.1.0
