@@ -1,0 +1,14 @@
+"""Tests for core module."""
+from etl_toolkit.core import compute_hash, load_config
+
+
+def test_compute_hash_returns_hex_string():
+    data = b"hello world"
+    result = compute_hash(data)
+    assert isinstance(result, str)
+    assert len(result) == 64  # SHA-256 hex digest length
+
+
+def test_compute_hash_deterministic():
+    data = b"test data"
+    assert compute_hash(data) == compute_hash(data)

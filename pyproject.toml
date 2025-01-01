@@ -1,0 +1,13 @@
+[build-system]
+requires = ["setuptools>=68.0", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "etl-toolkit"
+version = "0.1.0"
+description = "Modular Python ETL pipeline for CSV, JSON, and Parquet transformations"
+requires-python = ">=3.9"
+dependencies = []
+
+[project.optional-dependencies]
+dev = ["pytest>=7.0", "black>=23.0", "mypy>=1.0", "ruff>=0.1.0"]

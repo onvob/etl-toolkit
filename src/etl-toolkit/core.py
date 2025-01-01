@@ -1,0 +1,27 @@
+"""Core ETL pipeline module."""
+import hashlib
+import json
+import csv
+from pathlib import Path
+from typing import Any, Iterator
+
+def load_config(path: str) -> dict:
+    """Load a JSON configuration file."""
+    with open(path, "r") as fh:
+        return json.load(fh)
+
+def compute_hash(data: bytes, algorithm: str = "sha256") -> str:
+    """Return hex digest of data using the given algorithm."""
+    return hashlib.new(algorithm, data).hexdigest()
+
+def read_csv(path: str, delimiter: str = ",") -> Iterator[dict]:
+    """Yield rows from a CSV file as dictionaries."""
+    with open(path, "r", newline="") as fh:
+        reader = csv.DictReader(fh, delimiter=delimiter)
+        for row in reader:
+            yield row
+
+def read_json(path: str) -> Any:
+    """Parse a JSON file and return the resulting object."""
+    with open(path, "r") as fh:
+        return json.load(fh)

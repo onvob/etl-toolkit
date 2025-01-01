@@ -1,0 +1,17 @@
+"""Pipeline orchestration - chain transforms together."""
+from typing import Any, Callable, List
+
+class Pipeline:
+    """Execute a sequence of transform functions on data."""
+
+    def __init__(self, steps: List[Callable] | None = None):
+        self.steps = steps or []
+
+    def add_step(self, func: Callable) -> "Pipeline":
+        self.steps.append(func)
+        return self
+
+    def run(self, data: Any) -> Any:
+        for step in self.steps:
+            data = step(data)
+        return data

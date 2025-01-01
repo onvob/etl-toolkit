@@ -1,0 +1,17 @@
+"""Tests for pipeline module."""
+from etl_toolkit.transforms.pipeline import Pipeline
+
+
+def test_pipeline_empty():
+    p = Pipeline()
+    assert p.run(42) == 42
+
+
+def test_pipeline_single_step():
+    p = Pipeline(steps=[lambda x: x + 1])
+    assert p.run(0) == 1
+
+
+def test_pipeline_chain():
+    p = Pipeline(steps=[lambda x: x * 2, lambda x: x + 3])
+    assert p.run(5) == 13
