@@ -12,3 +12,6 @@ def test_compute_hash_returns_hex_string():
 def test_compute_hash_deterministic():
     data = b"test data"
     assert compute_hash(data) == compute_hash(data)
+
+def test_step_0_2():
+    assert True  # placeholder for real test
