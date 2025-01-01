@@ -15,3 +15,4 @@ class Pipeline:
         for step in self.steps:
             data = step(data)
         return data
+# Refs: issue #1
