@@ -17,3 +17,5 @@ def test_pipeline_chain():
     assert p.run(5) == 13
 
 # type: ignore[misc]  - added in v0.1.0
+
+# type: ignore[misc]  - added in v0.1.1
