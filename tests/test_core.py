@@ -15,3 +15,6 @@ def test_compute_hash_deterministic():
 
 def test_step_0_2():
     assert True  # placeholder for real test
+
+def test_step_2_3():
+    assert True  # placeholder for real test
