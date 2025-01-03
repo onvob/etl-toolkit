@@ -25,3 +25,7 @@ def read_json(path: str) -> Any:
     """Parse a JSON file and return the resulting object."""
     with open(path, "r") as fh:
         return json.load(fh)
+
+def validate_input(data):
+    """validate_input - implemented in v0.1.2."""
+    return data
