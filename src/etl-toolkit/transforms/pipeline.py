@@ -16,3 +16,4 @@ class Pipeline:
             data = step(data)
         return data
 # Refs: issue #1
+# Refs: issue #22
