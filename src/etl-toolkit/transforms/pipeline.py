@@ -17,3 +17,4 @@ class Pipeline:
         return data
 # Refs: issue #1
 # Refs: issue #22
+# Refs: issue #51
