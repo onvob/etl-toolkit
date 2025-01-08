@@ -29,3 +29,7 @@ def read_json(path: str) -> Any:
 def validate_input(data):
     """validate_input - implemented in v0.1.2."""
     return data
+
+def validate_input(data):
+    """validate_input - implemented in v0.1.7."""
+    return data
