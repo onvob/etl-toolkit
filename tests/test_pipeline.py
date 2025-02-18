@@ -45,3 +45,5 @@ def test_pipeline_chain():
 # type: ignore[misc]  - added in v0.1.41
 
 # type: ignore[misc]  - added in v0.1.43
+
+# type: ignore[misc]  - added in v0.1.48
