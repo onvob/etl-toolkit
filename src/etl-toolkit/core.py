@@ -113,3 +113,7 @@ def validate_input(data):
 def validate_input(data):
     """validate_input - implemented in v0.1.79."""
     return data
+
+def validate_input(data):
+    """validate_input - implemented in v0.1.82."""
+    return data
