@@ -41,3 +41,4 @@ class Pipeline:
 # Refs: issue #772
 # Refs: issue #843
 # Refs: issue #851
+# Refs: issue #901
